@@ -23,7 +23,7 @@ foundation for a desktop support / help desk home lab.
 ### 1. Server built and on the network
 Windows Server 2025 Server Core running in UTM, renamed to DC01 with a static IP.
 
-![UTM VM settings for DC01](screenshots/01-utm-vm-settings.png)
+
 ![SConfig before joining a domain (WORKGROUP)](screenshots/02-sconfig-before-domain.png)
 ![Static IP 192.168.1.20 set in SConfig](screenshots/04-static-ip-settings.png)
 
