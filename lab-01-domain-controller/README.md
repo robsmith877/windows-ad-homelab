@@ -67,10 +67,6 @@ Created rob.admin in the IT OU and added it to Domain Admins instead of using th
 - [create-admin.ps1](scripts/create-admin.ps1): creates a named Domain Admin account (prompts for the password)
 
 ## Problems I hit and how I fixed them
-- **Setup kept stopping at the product key screen.** The evaluation ISO in UTM
-  wouldn't continue without a key. I created an autounattend.xml answer file,
-  packaged it as its own small ISO, and attached it as a second drive so Setup
-  would skip that screen.
 - **Setup ignored my answer file.** UTM's guest tools ISO had its own answer
   file that took priority. I ejected the guest tools ISO, rebooted from the
   install media, and Setup picked up mine.
@@ -82,12 +78,6 @@ Created rob.admin in the IT OU and added it to Domain Admins instead of using th
   spot, and I started using Tab completion to avoid typing file names.
 
 ## What I learned
-- **Why a domain controller needs a static IP and uses itself for DNS.**
-  Computers find the domain by asking DNS where the domain controller is. If
-  DC01's IP changed, every computer would lose track of it. DC01 also points DNS
-  at itself, because only it holds the lab.local records, including the SRV
-  records clients use to find a DC. A forwarder to my router lets it still
-  resolve internet names.
 - **Installing the AD DS role is not the same as promoting the server.**
   Installing the role adds the software. Promoting (Install-ADDSForest) is what
   creates the domain, sets up DNS and turns the server into a domain controller.
