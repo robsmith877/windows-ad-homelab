@@ -30,7 +30,7 @@ Windows Server 2025 Server Core running in UTM, renamed to DC01 with a static IP
 ### 2. Creating the lab.local domain
 Installed the AD DS role, checked prerequisites, and promoted DC01 to the first domain controller in a new forest.
 
-![AD DS role installed](screenshots/05-adds-role-installed.png)
+![AD DS role installed](screenshots/05-adds-roles-adds.png)
 ![Prerequisite check passed](screenshots/07-prereq-check-passed.png)
 ![Promoting DC01 with Install-ADDSForest](screenshots/06-promote-new-forest.png)
 
