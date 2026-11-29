@@ -47,7 +47,7 @@ DC01 forwards internet lookups to the router, hosts the lab.local zone, and publ
 ![lab.local DNS zones and A records](screenshots/11a-dns-lab-local-zone.png)
 ![SRV record lookup for the domain controller](screenshots/11b-dns-lab-local-zone.png)
 ![DC01 in the Domain Controllers OU](screenshots/12-dc-in-domain-controllers-ou.png)
-![Health checks: Get-ADDomain, nslookup, net share, dcdiag](screenshots/13-health-checks-powershell.png)
+![Health checks: Get-ADDomain, nslookup, net share, dcdiag](screenshots/13a-health-checks-powershell.png)
 
 ### 5. OU structure built with PowerShell
 Copied create-ous.ps1 to DC01 from my Mac over the network and ran it to build the OU tree.
