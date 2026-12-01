@@ -1,0 +1,2 @@
+$pw = Read-Host "Temporary password for nina.nurse" -AsSecureString
+New-ADUser -Name "Nina Nurse" -GivenName "Nina" -Surname "Nurse" -SamAccountName "nina.nurse" -UserPrincipalName "nina.nurse@lab.local" -Path "OU=Nursing,OU=Users,OU=LAB,DC=lab,DC=local" -AccountPassword $pw -Enabled $true -ChangePasswordAtLogon $true
