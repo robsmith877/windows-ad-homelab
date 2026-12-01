@@ -9,6 +9,6 @@ Server Core managed entirely through SConfig and PowerShell.
 | Lab | Topic | Status |
 |---|---|---|
 | [1](lab-01-domain-controller) | Domain controller (AD DS, DNS, OUs) on Server Core | Complete |
-| 2 | Join Windows 11 to the domain | Planned |
+| 2 | Join Windows 11 to the domain | Complete |
 | 3 | Help desk ticket drills in AD | Planned |
 | 4 | Group Policy and file shares | Planned |
